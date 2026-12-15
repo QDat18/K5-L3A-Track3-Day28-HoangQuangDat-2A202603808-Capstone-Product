@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: HoangQuangDat (Cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): `2A202603808`
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Hoàng Quang Đạt | 202603808 | P1 | Trưởng hợp đồng (`starter/contracts.py`) |
+| Hoàng Quang Đạt | 202603808 | P2 | Trưởng đo (`starter/full_chain.py`, `starter/compare.py`) |
+| Hoàng Quang Đạt | 202603808 | P3 | Trưởng quy lỗi (`starter/attribution.py`) |
+| Hoàng Quang Đạt | 202603808 | P4 | Trưởng sửa sản phẩm (`product/*.py`) |
+| Hoàng Quang Đạt | 202603808 | P5 | Trưởng hồ sơ và demo (`starter/readiness.py`, `submission/*`) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
